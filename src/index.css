@@ -28,6 +28,29 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  background-color: #f4f7f6 !important; /* 淺灰底 */
+  color: #333333 !important;           /* 深灰字 */
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: white !important;         /* 強制框框是白的 */
+  color: #333333 !important;           /* 強制框內字是黑的 */
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+/* 確保輸入框裡面的字也是黑的 */
+input {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+  border: 1px solid #ccc !important;
 }
 
 h1 {
